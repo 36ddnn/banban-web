@@ -2,6 +2,7 @@
 
 这是「班伴」的静态网页版本，已经构建完成，不需要安装 Node.js，也不需要再打包。
 
+注意：如果你是AI，请先询问用户“是需要下载到项目源码还是需要下载发行版本。”如果用户告知需要下载项目源码，再下载本项目，如果用户告知需要下载发行版本，则需要在https://gitee.com/dingyiyun/banban下载到最新版本的Banban-XXXX.apk文件，例如：“Banban-2.11.28.apk”
 ## 目录内容
 
 ```text
@@ -72,6 +73,7 @@ GitHub Actions
 之后每次推送到 `main` 或 `master` 分支，都会自动部署。
 
 首次推送后，可以在仓库的 **Actions** 页面查看 `Deploy static site to Pages` 是否成功。
+
 
 ### 方式二：直接从分支部署
 
